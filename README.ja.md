@@ -24,7 +24,9 @@ GitHub Issues をバックエンドに使った、Claude Code 用の GTD（Getti
 
 ### プラグインインストール（Anthropic Directory）
 
-claude-todo-gtd は Anthropic Directory に掲載されています。プラグインの一覧画面（Claude Code では `/plugin`、Claude アプリではプラグイン画面）で **claude-todo-gtd** を検索してインストールしてください。
+プラグイン（`todo-gtd`）は Anthropic Directory に掲載されています。プラグインの一覧画面（Claude Code では `/plugin`、Claude アプリではプラグイン画面）で **todo-gtd** を検索してインストールしてください。
+
+> **名称変更:** 掲載名はこれまで `claude-todo-gtd` でした。旧名でインストール済みの場合、更新後は新しい名前 `todo-gtd` で表示される可能性があり、インストール名が現在と異なることがあります。現在の名前はプラグイン一覧画面で確認してください。GitHub リポジトリ（`saitoko/claude-todo-gtd`）は変わりません。
 
 > **注意:** ディレクトリの掲載版は最新リリースより遅れることがあります。最新版を使う場合は[下記の手順](#前提条件)による手動インストールをご利用ください。
 

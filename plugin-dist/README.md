@@ -1,4 +1,4 @@
-# claude-todo-gtd
+# todo-gtd
 
 A GTD (Getting Things Done) task manager for Claude Code and Claude, using GitHub Issues as the storage backend. Type `/todo` and manage your inbox, next actions, waiting-for items, someday/maybe lists, projects, and weekly reviews in natural language. No server is required: your tasks live as Issues in a private GitHub repository that you own.
 
@@ -6,16 +6,20 @@ A GTD (Getting Things Done) task manager for Claude Code and Claude, using GitHu
 
 This branch carries only the files the plugin needs: `commands/todo.md` (the `/todo` command definition), the plugin manifest, the license, and this README. The command engine, the shell wrapper, the test suite, and the full manual are kept on the `main` branch.
 
+## Requirements
+
+This plugin does not bundle or add any server. It requires a GitHub MCP server (the `github` connector) that you set up yourself, separately from this plugin. Without it, `/todo` cannot read or write Issues.
+
+- GitHub MCP server (`github` connector): you provide it and approve its access to the repository you will use for tasks.
+- A private GitHub repository that you own, to hold the Issues (see Setup below).
+
+Authorization is handled entirely by the connector you set up. This plugin does not declare any server of its own and never asks you to paste a secret into a file or a prompt.
+
 ## Setup
 
-### 1. Connect the GitHub MCP server (the `github` connector)
+### 1. Set up the GitHub MCP server yourself
 
-The plugin operates on Issues through the `github` connector. Connect it in Claude and approve access to the repository you will use for tasks.
-
-- In the Claude app: open the connectors screen, add the GitHub connector, and complete the sign-in flow in your browser.
-- In Claude Code: add a GitHub MCP server with the `/mcp` command, then confirm that its tools appear as `github`.
-
-Authorization is handled by the connector itself. This plugin never asks you to paste a secret into a file or a prompt.
+Before using `/todo`, make sure the `github` connector is available in your environment, following the connector or MCP server documentation for the Claude app or Claude Code you use. This step is done by you, outside this plugin.
 
 ### 2. Create a repository for your tasks
 
