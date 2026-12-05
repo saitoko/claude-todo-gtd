@@ -23,9 +23,7 @@ Just type `/todo` to add, manage, and review tasks entirely from the terminal.
 
 ### Plugin install (Anthropic Directory)
 
-The plugin (`todo-gtd`) is listed in the Anthropic Directory. Open the plugin browser (`/plugin` in Claude Code, or the plugins screen in the Claude app), search for **todo-gtd**, and install it.
-
-> **Renamed:** the listing was previously named `claude-todo-gtd`. If you installed it under the old name, the plugin may appear under the new name `todo-gtd` after an update, and the install name may differ from what you have now. Check the plugin browser for the current name. The GitHub repository (`saitoko/claude-todo-gtd`) is unchanged.
+claude-todo-gtd is listed in the Anthropic Directory. Open the plugin browser (`/plugin` in Claude Code, or the plugins screen in the Claude app), search for **claude-todo-gtd**, and install it.
 
 > **Note:** The directory listing may lag behind the latest release. To get the newest version, use the [manual install](#manual-install).
 
