@@ -26,6 +26,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [v2.10.2] - 2026-12-05
+
+### Changed
+
+- Anthropic Directory のポリシー検査で v2.10.1 が拒否された理由2件に対応した。(1) 掲載名が「Claude + 機能語」と読めるため、`.claude-plugin/plugin.json` の `name` を `claude-todo-gtd` から `todo-gtd` に変更した（version は 2.10.2）。リポジトリ名と GitHub URL は変えていない。(2) 配布用 README（`plugin-dist/README.md`）が plugin.json に宣言のないサーバーを追加するように読める案内をしていたため、「このプラグインはサーバーを同梱・追加しない。GitHub MCP サーバー（`github` コネクタ）は利用者が別途用意する前提条件である」ことを Requirements 節で明示した。plugin.json に mcpServers は追加していない。`README.md` / `README.ja.md` の Directory 検索名を `todo-gtd` に変え、旧名でインストール済みのユーザー向けに改名の注記を加えた。
+
+---
+
 ## [v2.10.1] - 2026-11-23
 
 ### Changed
